@@ -789,7 +789,7 @@ void Viewport::handleKeyPress(int systemKeyCode,
         break;
       case XK_M:
       case XK_m:
-        popupContextMenu();
+	disconnect();
         break;
       case XK_KP_Enter:
       case XK_Return:
